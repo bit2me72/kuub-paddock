@@ -1,9 +1,9 @@
 {
-  "version": "3.0.1",
-  "build": 30001,
+  "version": "3.0.3",
+  "build": 30003,
   "url": "https://kuub-paddock.pages.dev/firmware/kuub_paddock.bin",
-  "size": 1675584,
-  "sha256": "f74d73a8865e7dedb998ea1e825967da94ae991258ad51b4aed579404a14d180",
-  "sig": "MEYCIQCCoefbsSYA7P+rcL3ok7VfB4Y1tGd1B9c15RZFqM1X0QIhAOroc1Kcev5kOzkejfrB+oXQL8b1af9iCmXXmQGSki/G",
-  "notes": "prueba"
+  "size": 1676208,
+  "sha256": "368bdaf09dc8fed0b5695eab2ec6079a587d9b4f1d00a521a11b3444e8b9e05d",
+  "sig": "MEYCIQDOz3nthgo18VW/ExMuM29zFLCMzbd9ZnkqwZIo35bznQIhAOL07VKqdHGF0raTLBvVas1DcXa3NpsmQYtwEFG6qzSI",
+  "notes": "Prueba pantalla limpia"
 }

@@ -1,0 +1,9 @@
+{
+  "version": "3.0.1",
+  "build": 30001,
+  "url": "https://kuub-paddock.pages.dev/firmware/kuub_paddock.bin",
+  "size": 1675584,
+  "sha256": "f74d73a8865e7dedb998ea1e825967da94ae991258ad51b4aed579404a14d180",
+  "sig": "MEYCIQCCoefbsSYA7P+rcL3ok7VfB4Y1tGd1B9c15RZFqM1X0QIhAOroc1Kcev5kOzkejfrB+oXQL8b1af9iCmXXmQGSki/G",
+  "notes": "prueba"
+}

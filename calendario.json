@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-26T20:10:22.874Z",
+ "generated": "2026-11-29T21:01:50.977Z",
  "displayTz": "America/Mexico_City",
  "displayUtcOffsetSeconds": -21600,
  "note": "ts = segundos epoch UTC. start/end = fechas locales del circuito (YYYY-MM-DD). Si sessions está vacío, el horario aún no se publica.",
@@ -436,7 +436,7 @@
    "cc": "MO",
    "tbc": false,
    "series": "macau",
-   "seriesShort": "macau",
+   "seriesShort": "GT World Cup",
    "seriesName": "FIA GT World Cup · Macao",
    "org": "sro",
    "color": "#f59e0b",

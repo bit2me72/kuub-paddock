@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-29T21:01:50.977Z",
+ "generated": "2026-12-02T15:30:53.678Z",
  "displayTz": "America/Mexico_City",
  "displayUtcOffsetSeconds": -21600,
  "note": "ts = segundos epoch UTC. start/end = fechas locales del circuito (YYYY-MM-DD). Si sessions está vacío, el horario aún no se publica.",
@@ -939,6 +939,21 @@
    "id": 36
   },
   {
+   "start": "2027-04-15",
+   "end": "2027-04-18",
+   "name": "Paul Ricard · Endurance 6 h",
+   "circuit": "Circuit Paul Ricard",
+   "cc": "FR",
+   "tbc": false,
+   "series": "gtwc-europe",
+   "seriesShort": "GTWC EU",
+   "seriesName": "GT World Challenge Europe",
+   "org": "sro",
+   "color": "#f59e0b",
+   "sessions": [],
+   "id": 37
+  },
+  {
    "start": "2027-04-16",
    "end": "2027-04-17",
    "name": "Gran Premio de Long Beach",
@@ -950,21 +965,6 @@
    "seriesName": "WeatherTech SportsCar Championship",
    "org": "imsa",
    "color": "#ef4444",
-   "sessions": [],
-   "id": 37
-  },
-  {
-   "start": "2027-04-16",
-   "end": "2027-04-18",
-   "name": "Paul Ricard · Endurance 6 h",
-   "circuit": "Circuit Paul Ricard",
-   "cc": "FR",
-   "tbc": false,
-   "series": "gtwc-europe",
-   "seriesShort": "GTWC EU",
-   "seriesName": "GT World Challenge Europe",
-   "org": "sro",
-   "color": "#f59e0b",
    "sessions": [],
    "id": 38
   },
@@ -1091,7 +1091,7 @@
   {
    "start": "2027-05-01",
    "end": "2027-05-02",
-   "name": "Brands Hatch · Sprint · por confirmar",
+   "name": "Brands Hatch · Sprint",
    "circuit": "Brands Hatch",
    "cc": "GB",
    "tbc": false,
@@ -1434,21 +1434,6 @@
    "id": 69
   },
   {
-   "start": "2027-06-23",
-   "end": "2027-06-27",
-   "name": "24 Horas de Spa · Endurance",
-   "circuit": "Circuit de Spa-Francorchamps",
-   "cc": "BE",
-   "tbc": false,
-   "series": "gtwc-europe",
-   "seriesShort": "GTWC EU",
-   "seriesName": "GT World Challenge Europe",
-   "org": "sro",
-   "color": "#f59e0b",
-   "sessions": [],
-   "id": 70
-  },
-  {
    "start": "2027-06-24",
    "end": "2027-06-27",
    "name": "Six Hours of The Glen",
@@ -1460,6 +1445,21 @@
    "seriesName": "WeatherTech SportsCar Championship",
    "org": "imsa",
    "color": "#ef4444",
+   "sessions": [],
+   "id": 70
+  },
+  {
+   "start": "2027-06-24",
+   "end": "2027-06-27",
+   "name": "24 Horas de Spa · Endurance",
+   "circuit": "Circuit de Spa-Francorchamps",
+   "cc": "BE",
+   "tbc": false,
+   "series": "gtwc-europe",
+   "seriesShort": "GTWC EU",
+   "seriesName": "GT World Challenge Europe",
+   "org": "sro",
+   "color": "#f59e0b",
    "sessions": [],
    "id": 71
   },
@@ -1586,7 +1586,7 @@
   {
    "start": "2027-07-30",
    "end": "2027-08-01",
-   "name": "Magny-Cours · Sprint · por confirmar",
+   "name": "Magny-Cours · Sprint",
    "circuit": "Circuit de Nevers Magny-Cours",
    "cc": "FR",
    "tbc": false,
@@ -1706,7 +1706,7 @@
   {
    "start": "2027-08-27",
    "end": "2027-08-29",
-   "name": "Nürburgring · Endurance · por confirmar",
+   "name": "Nürburgring · Endurance",
    "circuit": "Nürburgring GP",
    "cc": "DE",
    "tbc": false,
@@ -1976,7 +1976,7 @@
   {
    "start": "2027-10-01",
    "end": "2027-10-03",
-   "name": "Hungaroring · Sprint (regresa) · por confirmar",
+   "name": "Hungaroring · Sprint (regresa)",
    "circuit": "Hungaroring",
    "cc": "HU",
    "tbc": false,
